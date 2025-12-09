@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Changer - Join Now</title>
+    <style>
+        /* General Styling */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #000; /* Black Background */
+            color: #fff; /* White Text */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 350px; /* Mobile width */
+            width: 100%;
+            padding: 20px;
+            background: #111; /* Slightly lighter inner background */
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Profile Section */
+        .profile-img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            margin-bottom: 10px;
+            border: 3px solid #00c3ff; /* Blue border for emphasis */
+        }
+
+        h2 {
+            font-size: 1.5em;
+            color: #00c3ff; /* Highlight color for name */
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            font-size: 0.9em;
+            color: #ccc;
+            margin-bottom: 20px;
+        }
+
+        /* Timer Section */
+        .timer-box {
+            background-color: #000;
+            padding: 15px 10px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border: 1px solid #333;
+        }
+
+        .timer-label {
+            font-size: 0.8em;
+            color: #aaa;
+            margin-bottom: 5px;
+        }
+
+        #countdown {
+            font-size: 2.5em;
+            font-weight: bold;
+            color: #00ff00; /* Green for timer */
+            font-family: monospace;
+        }
+
+        /* CTA Button */
+        .cta-button {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            background-color: #007bff; /* Bright Blue */
+            color: #fff;
+            text-decoration: none;
+            font-size: 1.1em;
+            font-weight: bold;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: background-color 0.3s, transform 0.1s;
+            margin-bottom: 20px;
+        }
+
+        .cta-button:hover {
+            background-color: #0056b3;
+        }
+
+        /* Description */
+        .description p {
+            font-size: 0.9em;
+            color: #999;
+            line-height: 1.4;
+            border-top: 1px dashed #333;
+            padding-top: 15px;
+        }
+
+        .description strong {
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <img src="https://via.placeholder.com/80/00c3ff/FFFFFF?text=P" alt="Profile Image" class="profile-img">
+    <h2>GAME CHANGER ABHI</h2>
+    <p class="subtitle">Indian Number 1 Trusted Cricket Prediction Channel</p>
+
+    <div class="timer-box">
+        <p class="timer-label">Time Remaining to Join Live:</p>
+        <div id="countdown">00:59</div>
+        <p class="timer-label">Seconds Left</p>
+    </div>
+
+    <a id="joinButton" href="YOUR_TELEGRAM_LINK_HERE" class="cta-button" target="_blank">
+        JOIN THE CHANNEL NOW
+    </a>
+
+    <div class="description">
+        <p>Join serious cricket lovers who rely on sharp, data-backed breakdowns before every big game!</p>
+        <p>First build trust, then play like a professional!</p>
+    </div>
+</div>
+
+<script>
+    // JavaScript for Countdown Timer
+    let timeLeft = 59; // Start the timer at 59 seconds, as seen in the video
+    const countdownElement = document.getElementById('countdown');
+    const joinButton = document.getElementById('joinButton');
+    const telegramLink = "https://t.me/yourchannelname"; // <-- Replace this with your actual Telegram link
+
+    // Set the button's actual link
+    joinButton.href = telegramLink;
+
+Tufan dada, [10-12-2025 01:19]
+function updateTimer() {
+        if (timeLeft >= 0) {
+            countdownElement.textContent = '00:' + String(timeLeft).padStart(2, '0');
+            timeLeft--;
+        } else {
+            clearInterval(timerInterval);
+            countdownElement.textContent = 'TIME UP!';
+            countdownElement.style.color = '#ff4d4d'; // Red color for Time Up
+            joinButton.textContent = 'JOIN NOW (Last Chance)';
+            // Optional: You might want to remove or change the button functionality here
+        }
+    }
+
+    // Start the timer
+    const timerInterval = setInterval(updateTimer, 1000);
+
+    // Initial call to display 59 immediately
+    updateTimer(); 
+</script>
+
+</body>
+</html>
